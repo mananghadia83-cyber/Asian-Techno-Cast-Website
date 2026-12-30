@@ -83,8 +83,9 @@ See **`TODO.md`**. Run `npm run todos` to list every remaining placeholder.
 
 ## Privacy
 
-There are no analytics and no cookies, so there is no cookie banner. Fonts are self-hosted. Google Maps loads only after a click.
-If you add analytics later, use a cookieless tool (e.g. Vercel Web Analytics), or add a consent banner and update the privacy policy.
+The site uses no cookies, so there is no cookie banner. Fonts are self-hosted, and Google Maps loads only after a click.
+Visitor statistics come from **Vercel Web Analytics**, which is cookieless. See them in Vercel → your project → **Analytics** (enable it there once).
+If you ever add a tool that sets cookies (e.g. Google Analytics), you will also need a consent banner and an updated privacy policy.
 
 ---
 

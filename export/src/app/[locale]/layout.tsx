@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Bebas_Neue, DM_Mono, DM_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
@@ -59,6 +60,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <Footer />
         </NextIntlClientProvider>
         <JsonLd data={organizationSchema(getCompany())} />
+        {/* Cookieless visitor statistics, shown in Vercel → Analytics. */}
+        <Analytics />
       </body>
     </html>
   );
