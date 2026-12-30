@@ -266,7 +266,7 @@
       {
         "title": "Cookies und Tracking",
         "paragraphs": [
-          "Diese Website verwendet keine Analyse-, Werbe- oder Tracking-Cookies. Deshalb wird kein Cookie-Banner angezeigt.",
+          "Diese Website verwendet keine Werbe- oder Tracking-Cookies. Deshalb wird kein Cookie-Banner angezeigt. Besuche zählen wir mit Vercel Web Analytics. Das Verfahren arbeitet ohne Cookies und identifiziert Sie nicht: Erfasst werden aufgerufene Seite, verweisende Website, Land, Browser und Gerätetyp; Ihre IP-Adresse wird nach der Verarbeitung verworfen. Rechtsgrundlage: unser berechtigtes Interesse, die Nutzung der Website zu verstehen (Art. 6 Abs. 1 lit. f DSGVO).",
           "Der Spam-Schutz im Anfrageformular nutzt Cloudflare Turnstile. Dabei werden technische Daten (z. B. IP-Adresse und Browsermerkmale) verarbeitet, um Menschen von Bots zu unterscheiden. Es werden keine Tracking-Cookies gesetzt.",
           "Die Karte auf der Kontaktseite wird erst von Google geladen, wenn Sie auf „Karte laden“ klicken."
         ]
@@ -274,7 +274,7 @@
       {
         "title": "Dienstleister",
         "list": [
-          "Vercel Inc. (USA): Hosting der Website und Speicherung hochgeladener Zeichnungen",
+          "Vercel Inc. (USA): Hosting der Website, cookielose Besucherstatistik und Speicherung hochgeladener Zeichnungen",
           "Resend (USA): Versand der E-Mails aus dem Anfrageformular",
           "Cloudflare Inc. (USA): Spam-Schutz (Turnstile)",
           "Google: Kartendarstellung, erst nach Klick auf „Karte laden“",

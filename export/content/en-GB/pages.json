@@ -429,7 +429,7 @@
       {
         "title": "Cookies and tracking",
         "paragraphs": [
-          "This website does not use analytics, advertising or tracking cookies, so no cookie banner is shown.",
+          "This website does not use advertising or tracking cookies, so no cookie banner is shown. We count visits with Vercel Web Analytics, which works without cookies and does not identify you: it records the page viewed, referring site, country, browser and device type, and discards your IP address after processing. Legal basis: our legitimate interest in understanding how the site is used (Art. 6(1)(f) UK GDPR / GDPR).",
           "Spam protection on the quote form uses Cloudflare Turnstile, which processes technical data (such as IP address and browser characteristics) to tell people from bots. It does not set tracking cookies.",
           "The map on the contact page is only loaded from Google if you click 'Load map'."
         ]
@@ -437,7 +437,7 @@
       {
         "title": "Service providers",
         "list": [
-          "Vercel Inc. (USA): website hosting and storage of uploaded drawings",
+          "Vercel Inc. (USA): website hosting, cookieless visitor statistics and storage of uploaded drawings",
           "Resend (USA): delivery of quote form emails",
           "Cloudflare Inc. (USA): spam protection (Turnstile)",
           "Google: map display, only after you click 'Load map'",
